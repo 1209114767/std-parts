@@ -1,0 +1,2035 @@
+{
+  "status": "PASS",
+  "standard": "ISO 4762 / ISO 10642 / ISO 4032 / ISO 7089 / project standoff",
+  "units": "mm",
+  "part_count": 42,
+  "expected_part_count": 42,
+  "parts": [
+    {
+      "part_number": "ISO4762_M3x8",
+      "family": "ISO4762",
+      "standard": "ISO 4762",
+      "size": "M3",
+      "length": 8.0,
+      "bbox_mm": {
+        "x": [
+          -2.75,
+          2.75
+        ],
+        "y": [
+          -2.75,
+          2.75
+        ],
+        "z": [
+          -8.0,
+          3.0
+        ]
+      },
+      "expected_bbox_mm": {
+        "x": [
+          -2.75,
+          2.75
+        ],
+        "y": [
+          -2.75,
+          2.75
+        ],
+        "z": [
+          -8.0,
+          3.0
+        ]
+      },
+      "bbox_ok": true,
+      "volume_mm3": 119,
+      "analytic_volume_mm3": 120.8,
+      "mass_g": 0.95,
+      "faces": 14,
+      "features": [
+        "[1] 旋转1",
+        "[2] 拉伸1"
+      ],
+      "thread": "plain shank",
+      "native_output": "parts/ISO4762_M3x8.ipt",
+      "file": "models/ISO4762_M3x8.step",
+      "sha256": "cbc756b92feb5e087f3b9f80b7b6a1a1b5aa19acdcac26406e8417bd34a29afe"
+    },
+    {
+      "part_number": "ISO4762_M3x10",
+      "family": "ISO4762",
+      "standard": "ISO 4762",
+      "size": "M3",
+      "length": 10.0,
+      "bbox_mm": {
+        "x": [
+          -2.75,
+          2.75
+        ],
+        "y": [
+          -2.75,
+          2.75
+        ],
+        "z": [
+          -10.0,
+          3.0
+        ]
+      },
+      "expected_bbox_mm": {
+        "x": [
+          -2.75,
+          2.75
+        ],
+        "y": [
+          -2.75,
+          2.75
+        ],
+        "z": [
+          -10.0,
+          3.0
+        ]
+      },
+      "bbox_ok": true,
+      "volume_mm3": 133,
+      "analytic_volume_mm3": 134.9,
+      "mass_g": 1.06,
+      "faces": 14,
+      "features": [
+        "[1] 旋转1",
+        "[2] 拉伸1"
+      ],
+      "thread": "plain shank",
+      "native_output": "parts/ISO4762_M3x10.ipt",
+      "file": "models/ISO4762_M3x10.step",
+      "sha256": "9331e37f6987befb049f9b952cc63117289ec3b6ebb898d9faa8e7436ad080e1"
+    },
+    {
+      "part_number": "ISO4762_M3x12",
+      "family": "ISO4762",
+      "standard": "ISO 4762",
+      "size": "M3",
+      "length": 12.0,
+      "bbox_mm": {
+        "x": [
+          -2.75,
+          2.75
+        ],
+        "y": [
+          -2.75,
+          2.75
+        ],
+        "z": [
+          -12.0,
+          3.0
+        ]
+      },
+      "expected_bbox_mm": {
+        "x": [
+          -2.75,
+          2.75
+        ],
+        "y": [
+          -2.75,
+          2.75
+        ],
+        "z": [
+          -12.0,
+          3.0
+        ]
+      },
+      "bbox_ok": true,
+      "volume_mm3": 147,
+      "analytic_volume_mm3": 149.1,
+      "mass_g": 1.17,
+      "faces": 14,
+      "features": [
+        "[1] 旋转1",
+        "[2] 拉伸1"
+      ],
+      "thread": "plain shank",
+      "native_output": "parts/ISO4762_M3x12.ipt",
+      "file": "models/ISO4762_M3x12.step",
+      "sha256": "61768968ee0a0ded103b48108e89ee72a707ea4644e7b91ec39020b9fb623d2e"
+    },
+    {
+      "part_number": "ISO4762_M3x16",
+      "family": "ISO4762",
+      "standard": "ISO 4762",
+      "size": "M3",
+      "length": 16.0,
+      "bbox_mm": {
+        "x": [
+          -2.75,
+          2.75
+        ],
+        "y": [
+          -2.75,
+          2.75
+        ],
+        "z": [
+          -16.0,
+          3.0
+        ]
+      },
+      "expected_bbox_mm": {
+        "x": [
+          -2.75,
+          2.75
+        ],
+        "y": [
+          -2.75,
+          2.75
+        ],
+        "z": [
+          -16.0,
+          3.0
+        ]
+      },
+      "bbox_ok": true,
+      "volume_mm3": 176,
+      "analytic_volume_mm3": 177.3,
+      "mass_g": 1.39,
+      "faces": 14,
+      "features": [
+        "[1] 旋转1",
+        "[2] 拉伸1"
+      ],
+      "thread": "plain shank",
+      "native_output": "parts/ISO4762_M3x16.ipt",
+      "file": "models/ISO4762_M3x16.step",
+      "sha256": "fd1d57f9632de858e8b410154a93a95d614d2eebf7eaa8c3b6405506a4e14854"
+    },
+    {
+      "part_number": "ISO4762_M4x8",
+      "family": "ISO4762",
+      "standard": "ISO 4762",
+      "size": "M4",
+      "length": 8.0,
+      "bbox_mm": {
+        "x": [
+          -3.5,
+          3.5
+        ],
+        "y": [
+          -3.5,
+          3.5
+        ],
+        "z": [
+          -8.0,
+          4.0
+        ]
+      },
+      "expected_bbox_mm": {
+        "x": [
+          -3.5,
+          3.5
+        ],
+        "y": [
+          -3.5,
+          3.5
+        ],
+        "z": [
+          -8.0,
+          4.0
+        ]
+      },
+      "bbox_ok": true,
+      "volume_mm3": 236,
+      "analytic_volume_mm3": 238.9,
+      "mass_g": 1.88,
+      "faces": 14,
+      "features": [
+        "[1] 旋转1",
+        "[2] 拉伸1"
+      ],
+      "thread": "plain shank",
+      "native_output": "parts/ISO4762_M4x8.ipt",
+      "file": "models/ISO4762_M4x8.step",
+      "sha256": "49491a7f14a165cfdced1d231731fedd76590762e5337b81a635742e740be12e"
+    },
+    {
+      "part_number": "ISO4762_M4x10",
+      "family": "ISO4762",
+      "standard": "ISO 4762",
+      "size": "M4",
+      "length": 10.0,
+      "bbox_mm": {
+        "x": [
+          -3.5,
+          3.5
+        ],
+        "y": [
+          -3.5,
+          3.5
+        ],
+        "z": [
+          -10.0,
+          4.0
+        ]
+      },
+      "expected_bbox_mm": {
+        "x": [
+          -3.5,
+          3.5
+        ],
+        "y": [
+          -3.5,
+          3.5
+        ],
+        "z": [
+          -10.0,
+          4.0
+        ]
+      },
+      "bbox_ok": true,
+      "volume_mm3": 262,
+      "analytic_volume_mm3": 264.0,
+      "mass_g": 2.07,
+      "faces": 14,
+      "features": [
+        "[1] 旋转1",
+        "[2] 拉伸1"
+      ],
+      "thread": "plain shank",
+      "native_output": "parts/ISO4762_M4x10.ipt",
+      "file": "models/ISO4762_M4x10.step",
+      "sha256": "5b5c39cdb483123cfe320c8b124b2bc6e540b0ef0eec6cf26bce98162791ff2b"
+    },
+    {
+      "part_number": "ISO4762_M4x12",
+      "family": "ISO4762",
+      "standard": "ISO 4762",
+      "size": "M4",
+      "length": 12.0,
+      "bbox_mm": {
+        "x": [
+          -3.5,
+          3.5
+        ],
+        "y": [
+          -3.5,
+          3.5
+        ],
+        "z": [
+          -12.0,
+          4.0
+        ]
+      },
+      "expected_bbox_mm": {
+        "x": [
+          -3.5,
+          3.5
+        ],
+        "y": [
+          -3.5,
+          3.5
+        ],
+        "z": [
+          -12.0,
+          4.0
+        ]
+      },
+      "bbox_ok": true,
+      "volume_mm3": 287,
+      "analytic_volume_mm3": 289.1,
+      "mass_g": 2.27,
+      "faces": 14,
+      "features": [
+        "[1] 旋转1",
+        "[2] 拉伸1"
+      ],
+      "thread": "plain shank",
+      "native_output": "parts/ISO4762_M4x12.ipt",
+      "file": "models/ISO4762_M4x12.step",
+      "sha256": "7fb45f5dc662f4f6edabd11ab58ff3f78fe2f2f69162bcc0186eff0b44dccc3d"
+    },
+    {
+      "part_number": "ISO4762_M4x16",
+      "family": "ISO4762",
+      "standard": "ISO 4762",
+      "size": "M4",
+      "length": 16.0,
+      "bbox_mm": {
+        "x": [
+          -3.5,
+          3.5
+        ],
+        "y": [
+          -3.5,
+          3.5
+        ],
+        "z": [
+          -16.0,
+          4.0
+        ]
+      },
+      "expected_bbox_mm": {
+        "x": [
+          -3.5,
+          3.5
+        ],
+        "y": [
+          -3.5,
+          3.5
+        ],
+        "z": [
+          -16.0,
+          4.0
+        ]
+      },
+      "bbox_ok": true,
+      "volume_mm3": 337,
+      "analytic_volume_mm3": 339.4,
+      "mass_g": 2.66,
+      "faces": 14,
+      "features": [
+        "[1] 旋转1",
+        "[2] 拉伸1"
+      ],
+      "thread": "plain shank",
+      "native_output": "parts/ISO4762_M4x16.ipt",
+      "file": "models/ISO4762_M4x16.step",
+      "sha256": "1fbd80dd27bf1facb1c2c14f7d380b852f375bf2fee1ff79872ae9e4e42665ac"
+    },
+    {
+      "part_number": "ISO4762_M4x20",
+      "family": "ISO4762",
+      "standard": "ISO 4762",
+      "size": "M4",
+      "length": 20.0,
+      "bbox_mm": {
+        "x": [
+          -3.5,
+          3.5
+        ],
+        "y": [
+          -3.5,
+          3.5
+        ],
+        "z": [
+          -20.0,
+          4.0
+        ]
+      },
+      "expected_bbox_mm": {
+        "x": [
+          -3.5,
+          3.5
+        ],
+        "y": [
+          -3.5,
+          3.5
+        ],
+        "z": [
+          -20.0,
+          4.0
+        ]
+      },
+      "bbox_ok": true,
+      "volume_mm3": 387,
+      "analytic_volume_mm3": 389.7,
+      "mass_g": 3.06,
+      "faces": 14,
+      "features": [
+        "[1] 旋转1",
+        "[2] 拉伸1"
+      ],
+      "thread": "plain shank",
+      "native_output": "parts/ISO4762_M4x20.ipt",
+      "file": "models/ISO4762_M4x20.step",
+      "sha256": "74238d7dd4e5f538a83b47f3ba99b54588d9daa785f27e548b6a2d8886c568e3"
+    },
+    {
+      "part_number": "ISO4762_M4x25",
+      "family": "ISO4762",
+      "standard": "ISO 4762",
+      "size": "M4",
+      "length": 25.0,
+      "bbox_mm": {
+        "x": [
+          -3.5,
+          3.5
+        ],
+        "y": [
+          -3.5,
+          3.5
+        ],
+        "z": [
+          -25.0,
+          4.0
+        ]
+      },
+      "expected_bbox_mm": {
+        "x": [
+          -3.5,
+          3.5
+        ],
+        "y": [
+          -3.5,
+          3.5
+        ],
+        "z": [
+          -25.0,
+          4.0
+        ]
+      },
+      "bbox_ok": true,
+      "volume_mm3": 450,
+      "analytic_volume_mm3": 452.5,
+      "mass_g": 3.55,
+      "faces": 14,
+      "features": [
+        "[1] 旋转1",
+        "[2] 拉伸1"
+      ],
+      "thread": "plain shank",
+      "native_output": "parts/ISO4762_M4x25.ipt",
+      "file": "models/ISO4762_M4x25.step",
+      "sha256": "a14af7913e6443f6b2b55128404047fbccb866a956890e7f4da2416678b25247"
+    },
+    {
+      "part_number": "ISO4762_M5x12",
+      "family": "ISO4762",
+      "standard": "ISO 4762",
+      "size": "M5",
+      "length": 12.0,
+      "bbox_mm": {
+        "x": [
+          -4.25,
+          4.25
+        ],
+        "y": [
+          -4.25,
+          4.25
+        ],
+        "z": [
+          -12.0,
+          5.0
+        ]
+      },
+      "expected_bbox_mm": {
+        "x": [
+          -4.25,
+          4.25
+        ],
+        "y": [
+          -4.25,
+          4.25
+        ],
+        "z": [
+          -12.0,
+          5.0
+        ]
+      },
+      "bbox_ok": true,
+      "volume_mm3": 482,
+      "analytic_volume_mm3": 484.7,
+      "mass_g": 3.8,
+      "faces": 14,
+      "features": [
+        "[1] 旋转1",
+        "[2] 拉伸1"
+      ],
+      "thread": "plain shank",
+      "native_output": "parts/ISO4762_M5x12.ipt",
+      "file": "models/ISO4762_M5x12.step",
+      "sha256": "b60c234f15a7fc7b9e406fd81d6ebfd3cf066a0cc226a38779b265a31608f6c9"
+    },
+    {
+      "part_number": "ISO4762_M5x16",
+      "family": "ISO4762",
+      "standard": "ISO 4762",
+      "size": "M5",
+      "length": 16.0,
+      "bbox_mm": {
+        "x": [
+          -4.25,
+          4.25
+        ],
+        "y": [
+          -4.25,
+          4.25
+        ],
+        "z": [
+          -16.0,
+          5.0
+        ]
+      },
+      "expected_bbox_mm": {
+        "x": [
+          -4.25,
+          4.25
+        ],
+        "y": [
+          -4.25,
+          4.25
+        ],
+        "z": [
+          -16.0,
+          5.0
+        ]
+      },
+      "bbox_ok": true,
+      "volume_mm3": 560,
+      "analytic_volume_mm3": 563.2,
+      "mass_g": 4.42,
+      "faces": 14,
+      "features": [
+        "[1] 旋转1",
+        "[2] 拉伸1"
+      ],
+      "thread": "plain shank",
+      "native_output": "parts/ISO4762_M5x16.ipt",
+      "file": "models/ISO4762_M5x16.step",
+      "sha256": "17a44d04b97b88607fbd2994abb7a784ac0a62a07bdd08099f71f3ff10a8a0b0"
+    },
+    {
+      "part_number": "ISO4762_M5x20",
+      "family": "ISO4762",
+      "standard": "ISO 4762",
+      "size": "M5",
+      "length": 20.0,
+      "bbox_mm": {
+        "x": [
+          -4.25,
+          4.25
+        ],
+        "y": [
+          -4.25,
+          4.25
+        ],
+        "z": [
+          -20.0,
+          5.0
+        ]
+      },
+      "expected_bbox_mm": {
+        "x": [
+          -4.25,
+          4.25
+        ],
+        "y": [
+          -4.25,
+          4.25
+        ],
+        "z": [
+          -20.0,
+          5.0
+        ]
+      },
+      "bbox_ok": true,
+      "volume_mm3": 639,
+      "analytic_volume_mm3": 641.8,
+      "mass_g": 5.04,
+      "faces": 14,
+      "features": [
+        "[1] 旋转1",
+        "[2] 拉伸1"
+      ],
+      "thread": "plain shank",
+      "native_output": "parts/ISO4762_M5x20.ipt",
+      "file": "models/ISO4762_M5x20.step",
+      "sha256": "7a4a584ec50d2199c6dc763044e5dd1859e284efea94cb292d38db357ac0ba16"
+    },
+    {
+      "part_number": "ISO4762_M5x25",
+      "family": "ISO4762",
+      "standard": "ISO 4762",
+      "size": "M5",
+      "length": 25.0,
+      "bbox_mm": {
+        "x": [
+          -4.25,
+          4.25
+        ],
+        "y": [
+          -4.25,
+          4.25
+        ],
+        "z": [
+          -25.0,
+          5.0
+        ]
+      },
+      "expected_bbox_mm": {
+        "x": [
+          -4.25,
+          4.25
+        ],
+        "y": [
+          -4.25,
+          4.25
+        ],
+        "z": [
+          -25.0,
+          5.0
+        ]
+      },
+      "bbox_ok": true,
+      "volume_mm3": 737,
+      "analytic_volume_mm3": 740.0,
+      "mass_g": 5.81,
+      "faces": 14,
+      "features": [
+        "[1] 旋转1",
+        "[2] 拉伸1"
+      ],
+      "thread": "plain shank",
+      "native_output": "parts/ISO4762_M5x25.ipt",
+      "file": "models/ISO4762_M5x25.step",
+      "sha256": "870d9cbfa0372c80b4505644aca0a1b8591e41fb0f2ffd04c34ccac0e422fdb7"
+    },
+    {
+      "part_number": "ISO4762_M6x16",
+      "family": "ISO4762",
+      "standard": "ISO 4762",
+      "size": "M6",
+      "length": 16.0,
+      "bbox_mm": {
+        "x": [
+          -5.0,
+          5.0
+        ],
+        "y": [
+          -5.0,
+          5.0
+        ],
+        "z": [
+          -16.0,
+          6.0
+        ]
+      },
+      "expected_bbox_mm": {
+        "x": [
+          -5.0,
+          5.0
+        ],
+        "y": [
+          -5.0,
+          5.0
+        ],
+        "z": [
+          -16.0,
+          6.0
+        ]
+      },
+      "bbox_ok": true,
+      "volume_mm3": 855,
+      "analytic_volume_mm3": 858.7,
+      "mass_g": 6.74,
+      "faces": 14,
+      "features": [
+        "[1] 旋转1",
+        "[2] 拉伸1"
+      ],
+      "thread": "plain shank",
+      "native_output": "parts/ISO4762_M6x16.ipt",
+      "file": "models/ISO4762_M6x16.step",
+      "sha256": "edbe01511eeee520f080ccac59f6bc70fc22b74c3c89df1541f4f58f3f2d8a24"
+    },
+    {
+      "part_number": "ISO4762_M6x20",
+      "family": "ISO4762",
+      "standard": "ISO 4762",
+      "size": "M6",
+      "length": 20.0,
+      "bbox_mm": {
+        "x": [
+          -5.0,
+          5.0
+        ],
+        "y": [
+          -5.0,
+          5.0
+        ],
+        "z": [
+          -20.0,
+          6.0
+        ]
+      },
+      "expected_bbox_mm": {
+        "x": [
+          -5.0,
+          5.0
+        ],
+        "y": [
+          -5.0,
+          5.0
+        ],
+        "z": [
+          -20.0,
+          6.0
+        ]
+      },
+      "bbox_ok": true,
+      "volume_mm3": 968,
+      "analytic_volume_mm3": 971.8,
+      "mass_g": 7.63,
+      "faces": 14,
+      "features": [
+        "[1] 旋转1",
+        "[2] 拉伸1"
+      ],
+      "thread": "plain shank",
+      "native_output": "parts/ISO4762_M6x20.ipt",
+      "file": "models/ISO4762_M6x20.step",
+      "sha256": "866cc913f2666650cc78234b1d6e03ad21de2c78923cb40b5113975f98ca1ed6"
+    },
+    {
+      "part_number": "ISO4762_M6x25",
+      "family": "ISO4762",
+      "standard": "ISO 4762",
+      "size": "M6",
+      "length": 25.0,
+      "bbox_mm": {
+        "x": [
+          -5.0,
+          5.0
+        ],
+        "y": [
+          -5.0,
+          5.0
+        ],
+        "z": [
+          -25.0,
+          6.0
+        ]
+      },
+      "expected_bbox_mm": {
+        "x": [
+          -5.0,
+          5.0
+        ],
+        "y": [
+          -5.0,
+          5.0
+        ],
+        "z": [
+          -25.0,
+          6.0
+        ]
+      },
+      "bbox_ok": true,
+      "volume_mm3": 1110,
+      "analytic_volume_mm3": 1113.1,
+      "mass_g": 8.74,
+      "faces": 14,
+      "features": [
+        "[1] 旋转1",
+        "[2] 拉伸1"
+      ],
+      "thread": "plain shank",
+      "native_output": "parts/ISO4762_M6x25.ipt",
+      "file": "models/ISO4762_M6x25.step",
+      "sha256": "573c3dc40635301565ff1a374527aea459563d741e7136ca8d529d33c16fc938"
+    },
+    {
+      "part_number": "ISO10642_M3x8",
+      "family": "ISO10642",
+      "standard": "ISO 10642",
+      "size": "M3",
+      "length": 8.0,
+      "bbox_mm": {
+        "x": [
+          -3.0,
+          3.0
+        ],
+        "y": [
+          -3.0,
+          3.0
+        ],
+        "z": [
+          -8.0,
+          0.0
+        ]
+      },
+      "expected_bbox_mm": {
+        "x": [
+          -3.0,
+          3.0
+        ],
+        "y": [
+          -3.0,
+          3.0
+        ],
+        "z": [
+          -8.0,
+          0.0
+        ]
+      },
+      "bbox_ok": true,
+      "volume_mm3": 67,
+      "analytic_volume_mm3": 67.6,
+      "mass_g": 0.53,
+      "faces": 12,
+      "features": [
+        "[1] 旋转1",
+        "[2] 拉伸1"
+      ],
+      "thread": "plain shank",
+      "native_output": "parts/ISO10642_M3x8.ipt",
+      "file": "models/ISO10642_M3x8.step",
+      "sha256": "91d89d6105341c1989677fd79d5946bfb36796e9455ff285d4ee9cce4b637adf"
+    },
+    {
+      "part_number": "ISO10642_M3x10",
+      "family": "ISO10642",
+      "standard": "ISO 10642",
+      "size": "M3",
+      "length": 10.0,
+      "bbox_mm": {
+        "x": [
+          -3.0,
+          3.0
+        ],
+        "y": [
+          -3.0,
+          3.0
+        ],
+        "z": [
+          -10.0,
+          0.0
+        ]
+      },
+      "expected_bbox_mm": {
+        "x": [
+          -3.0,
+          3.0
+        ],
+        "y": [
+          -3.0,
+          3.0
+        ],
+        "z": [
+          -10.0,
+          0.0
+        ]
+      },
+      "bbox_ok": true,
+      "volume_mm3": 81,
+      "analytic_volume_mm3": 81.7,
+      "mass_g": 0.64,
+      "faces": 12,
+      "features": [
+        "[1] 旋转1",
+        "[2] 拉伸1"
+      ],
+      "thread": "plain shank",
+      "native_output": "parts/ISO10642_M3x10.ipt",
+      "file": "models/ISO10642_M3x10.step",
+      "sha256": "fa4689171695a821f17b3249d4be3ffa5da5f91195d059d0f62904a2da065618"
+    },
+    {
+      "part_number": "ISO10642_M3x12",
+      "family": "ISO10642",
+      "standard": "ISO 10642",
+      "size": "M3",
+      "length": 12.0,
+      "bbox_mm": {
+        "x": [
+          -3.0,
+          3.0
+        ],
+        "y": [
+          -3.0,
+          3.0
+        ],
+        "z": [
+          -12.0,
+          0.0
+        ]
+      },
+      "expected_bbox_mm": {
+        "x": [
+          -3.0,
+          3.0
+        ],
+        "y": [
+          -3.0,
+          3.0
+        ],
+        "z": [
+          -12.0,
+          0.0
+        ]
+      },
+      "bbox_ok": true,
+      "volume_mm3": 95,
+      "analytic_volume_mm3": 95.8,
+      "mass_g": 0.75,
+      "faces": 12,
+      "features": [
+        "[1] 旋转1",
+        "[2] 拉伸1"
+      ],
+      "thread": "plain shank",
+      "native_output": "parts/ISO10642_M3x12.ipt",
+      "file": "models/ISO10642_M3x12.step",
+      "sha256": "43dd417d821852b48c050166dfbaffc1ff0aaa9ed269014dd0a999756d40bfb9"
+    },
+    {
+      "part_number": "ISO10642_M4x10",
+      "family": "ISO10642",
+      "standard": "ISO 10642",
+      "size": "M4",
+      "length": 10.0,
+      "bbox_mm": {
+        "x": [
+          -4.0,
+          4.0
+        ],
+        "y": [
+          -4.0,
+          4.0
+        ],
+        "z": [
+          -10.0,
+          0.0
+        ]
+      },
+      "expected_bbox_mm": {
+        "x": [
+          -4.0,
+          4.0
+        ],
+        "y": [
+          -4.0,
+          4.0
+        ],
+        "z": [
+          -10.0,
+          0.0
+        ]
+      },
+      "bbox_ok": true,
+      "volume_mm3": 151,
+      "analytic_volume_mm3": 152.7,
+      "mass_g": 1.2,
+      "faces": 12,
+      "features": [
+        "[1] 旋转1",
+        "[2] 拉伸1"
+      ],
+      "thread": "plain shank",
+      "native_output": "parts/ISO10642_M4x10.ipt",
+      "file": "models/ISO10642_M4x10.step",
+      "sha256": "48c4346381ab750b1857dcc0e28fc0df23e72e3cede451d82cdd9cea853b49a3"
+    },
+    {
+      "part_number": "ISO10642_M4x12",
+      "family": "ISO10642",
+      "standard": "ISO 10642",
+      "size": "M4",
+      "length": 12.0,
+      "bbox_mm": {
+        "x": [
+          -4.0,
+          4.0
+        ],
+        "y": [
+          -4.0,
+          4.0
+        ],
+        "z": [
+          -12.0,
+          0.0
+        ]
+      },
+      "expected_bbox_mm": {
+        "x": [
+          -4.0,
+          4.0
+        ],
+        "y": [
+          -4.0,
+          4.0
+        ],
+        "z": [
+          -12.0,
+          0.0
+        ]
+      },
+      "bbox_ok": true,
+      "volume_mm3": 176,
+      "analytic_volume_mm3": 177.8,
+      "mass_g": 1.4,
+      "faces": 12,
+      "features": [
+        "[1] 旋转1",
+        "[2] 拉伸1"
+      ],
+      "thread": "plain shank",
+      "native_output": "parts/ISO10642_M4x12.ipt",
+      "file": "models/ISO10642_M4x12.step",
+      "sha256": "7c7280f897dcb2b1ff9ab02eb3ea71df7ff8343f5971c7be6521d4c00e28d4d6"
+    },
+    {
+      "part_number": "ISO10642_M4x16",
+      "family": "ISO10642",
+      "standard": "ISO 10642",
+      "size": "M4",
+      "length": 16.0,
+      "bbox_mm": {
+        "x": [
+          -4.0,
+          4.0
+        ],
+        "y": [
+          -4.0,
+          4.0
+        ],
+        "z": [
+          -16.0,
+          0.0
+        ]
+      },
+      "expected_bbox_mm": {
+        "x": [
+          -4.0,
+          4.0
+        ],
+        "y": [
+          -4.0,
+          4.0
+        ],
+        "z": [
+          -16.0,
+          0.0
+        ]
+      },
+      "bbox_ok": true,
+      "volume_mm3": 227,
+      "analytic_volume_mm3": 228.1,
+      "mass_g": 1.79,
+      "faces": 12,
+      "features": [
+        "[1] 旋转1",
+        "[2] 拉伸1"
+      ],
+      "thread": "plain shank",
+      "native_output": "parts/ISO10642_M4x16.ipt",
+      "file": "models/ISO10642_M4x16.step",
+      "sha256": "4a7cd14ac49bead2958f9a56607dc0e05b407d75cc1b848f5ca3551dffffc01d"
+    },
+    {
+      "part_number": "ISO10642_M4x20",
+      "family": "ISO10642",
+      "standard": "ISO 10642",
+      "size": "M4",
+      "length": 20.0,
+      "bbox_mm": {
+        "x": [
+          -4.0,
+          4.0
+        ],
+        "y": [
+          -4.0,
+          4.0
+        ],
+        "z": [
+          -20.0,
+          0.0
+        ]
+      },
+      "expected_bbox_mm": {
+        "x": [
+          -4.0,
+          4.0
+        ],
+        "y": [
+          -4.0,
+          4.0
+        ],
+        "z": [
+          -20.0,
+          0.0
+        ]
+      },
+      "bbox_ok": true,
+      "volume_mm3": 277,
+      "analytic_volume_mm3": 278.3,
+      "mass_g": 2.18,
+      "faces": 12,
+      "features": [
+        "[1] 旋转1",
+        "[2] 拉伸1"
+      ],
+      "thread": "plain shank",
+      "native_output": "parts/ISO10642_M4x20.ipt",
+      "file": "models/ISO10642_M4x20.step",
+      "sha256": "0e88abcd0ef95e4aec280e6ce9c3377a2a8e4b0d8609c4dd3dc97d99ee4550b9"
+    },
+    {
+      "part_number": "ISO10642_M5x16",
+      "family": "ISO10642",
+      "standard": "ISO 10642",
+      "size": "M5",
+      "length": 16.0,
+      "bbox_mm": {
+        "x": [
+          -5.0,
+          5.0
+        ],
+        "y": [
+          -5.0,
+          5.0
+        ],
+        "z": [
+          -16.0,
+          0.0
+        ]
+      },
+      "expected_bbox_mm": {
+        "x": [
+          -5.0,
+          5.0
+        ],
+        "y": [
+          -5.0,
+          5.0
+        ],
+        "z": [
+          -16.0,
+          0.0
+        ]
+      },
+      "bbox_ok": true,
+      "volume_mm3": 366,
+      "analytic_volume_mm3": 367.9,
+      "mass_g": 2.89,
+      "faces": 12,
+      "features": [
+        "[1] 旋转1",
+        "[2] 拉伸1"
+      ],
+      "thread": "plain shank",
+      "native_output": "parts/ISO10642_M5x16.ipt",
+      "file": "models/ISO10642_M5x16.step",
+      "sha256": "6efaf14229e7c8e7cc20a16f1235c56f82b36e5ccdfc61f79e955a3b4c7529e7"
+    },
+    {
+      "part_number": "ISO10642_M5x20",
+      "family": "ISO10642",
+      "standard": "ISO 10642",
+      "size": "M5",
+      "length": 20.0,
+      "bbox_mm": {
+        "x": [
+          -5.0,
+          5.0
+        ],
+        "y": [
+          -5.0,
+          5.0
+        ],
+        "z": [
+          -20.0,
+          0.0
+        ]
+      },
+      "expected_bbox_mm": {
+        "x": [
+          -5.0,
+          5.0
+        ],
+        "y": [
+          -5.0,
+          5.0
+        ],
+        "z": [
+          -20.0,
+          0.0
+        ]
+      },
+      "bbox_ok": true,
+      "volume_mm3": 445,
+      "analytic_volume_mm3": 446.5,
+      "mass_g": 3.5,
+      "faces": 12,
+      "features": [
+        "[1] 旋转1",
+        "[2] 拉伸1"
+      ],
+      "thread": "plain shank",
+      "native_output": "parts/ISO10642_M5x20.ipt",
+      "file": "models/ISO10642_M5x20.step",
+      "sha256": "1003e6d2ec14a327725e14797301c0ddd30fce199264e2d66978cffceeed3867"
+    },
+    {
+      "part_number": "ISO4032_M3",
+      "family": "ISO4032",
+      "standard": "ISO 4032",
+      "size": "M3",
+      "length": null,
+      "bbox_mm": {
+        "x": [
+          -2.75,
+          2.75
+        ],
+        "y": [
+          -3.18,
+          3.18
+        ],
+        "z": [
+          0.0,
+          2.4
+        ]
+      },
+      "expected_bbox_mm": {
+        "x": [
+          -2.75,
+          2.75
+        ],
+        "y": [
+          -3.1754264805429417,
+          3.1754264805429417
+        ],
+        "z": [
+          0.0,
+          2.4
+        ]
+      },
+      "bbox_ok": true,
+      "volume_mm3": 43,
+      "analytic_volume_mm3": 51.1,
+      "mass_g": 0.4,
+      "faces": 11,
+      "features": [
+        "[1] 拉伸1",
+        "[2] 孔1",
+        "[3] 旋转1",
+        "[4] 旋转2"
+      ],
+      "thread": "cosmetic (tapped hole)",
+      "native_output": "parts/ISO4032_M3.ipt",
+      "file": "models/ISO4032_M3.step",
+      "sha256": "c16b9da6f3b9eed6349aa3a099ea2ca58226d7fa7f08e406a91223063001f019"
+    },
+    {
+      "part_number": "ISO4032_M4",
+      "family": "ISO4032",
+      "standard": "ISO 4032",
+      "size": "M4",
+      "length": null,
+      "bbox_mm": {
+        "x": [
+          -3.5,
+          3.5
+        ],
+        "y": [
+          -4.04,
+          4.04
+        ],
+        "z": [
+          0.0,
+          3.2
+        ]
+      },
+      "expected_bbox_mm": {
+        "x": [
+          -3.5,
+          3.5
+        ],
+        "y": [
+          -4.041451884327381,
+          4.041451884327381
+        ],
+        "z": [
+          0.0,
+          3.2
+        ]
+      },
+      "bbox_ok": true,
+      "volume_mm3": 97,
+      "analytic_volume_mm3": 108.4,
+      "mass_g": 0.85,
+      "faces": 11,
+      "features": [
+        "[1] 拉伸1",
+        "[2] 孔1",
+        "[3] 旋转1",
+        "[4] 旋转2"
+      ],
+      "thread": "cosmetic (tapped hole)",
+      "native_output": "parts/ISO4032_M4.ipt",
+      "file": "models/ISO4032_M4.step",
+      "sha256": "06771055ccca29fe76d95ff727d28db45cf10a3cabb611806a7daf67552df16b"
+    },
+    {
+      "part_number": "ISO4032_M5",
+      "family": "ISO4032",
+      "standard": "ISO 4032",
+      "size": "M5",
+      "length": null,
+      "bbox_mm": {
+        "x": [
+          -4.0,
+          4.0
+        ],
+        "y": [
+          -4.62,
+          4.62
+        ],
+        "z": [
+          0.0,
+          4.0
+        ]
+      },
+      "expected_bbox_mm": {
+        "x": [
+          -4.0,
+          4.0
+        ],
+        "y": [
+          -4.618802153517007,
+          4.618802153517007
+        ],
+        "z": [
+          0.0,
+          4.0
+        ]
+      },
+      "bbox_ok": true,
+      "volume_mm3": 153,
+      "analytic_volume_mm3": 166.3,
+      "mass_g": 1.31,
+      "faces": 11,
+      "features": [
+        "[1] 拉伸1",
+        "[2] 孔1",
+        "[3] 旋转1",
+        "[4] 旋转2"
+      ],
+      "thread": "cosmetic (tapped hole)",
+      "native_output": "parts/ISO4032_M5.ipt",
+      "file": "models/ISO4032_M5.step",
+      "sha256": "61ec8d978c92b60eea9c43bd801ac33d1095cd9c1d9335e7f914618a1f391cdd"
+    },
+    {
+      "part_number": "ISO4032_M6",
+      "family": "ISO4032",
+      "standard": "ISO 4032",
+      "size": "M6",
+      "length": null,
+      "bbox_mm": {
+        "x": [
+          -5.0,
+          5.0
+        ],
+        "y": [
+          -5.77,
+          5.77
+        ],
+        "z": [
+          0.0,
+          5.0
+        ]
+      },
+      "expected_bbox_mm": {
+        "x": [
+          -5.0,
+          5.0
+        ],
+        "y": [
+          -5.773502691896258,
+          5.773502691896258
+        ],
+        "z": [
+          0.0,
+          5.0
+        ]
+      },
+      "bbox_ok": true,
+      "volume_mm3": 317,
+      "analytic_volume_mm3": 334.8,
+      "mass_g": 2.63,
+      "faces": 11,
+      "features": [
+        "[1] 拉伸1",
+        "[2] 孔1",
+        "[3] 旋转1",
+        "[4] 旋转2"
+      ],
+      "thread": "cosmetic (tapped hole)",
+      "native_output": "parts/ISO4032_M6.ipt",
+      "file": "models/ISO4032_M6.step",
+      "sha256": "45b93da037083d8ae69df411208604652f9616735ba65db1975f6832acd02ec9"
+    },
+    {
+      "part_number": "ISO7089_M3",
+      "family": "ISO7089",
+      "standard": "ISO 7089",
+      "size": "M3",
+      "length": null,
+      "bbox_mm": {
+        "x": [
+          -3.5,
+          3.5
+        ],
+        "y": [
+          -3.5,
+          3.5
+        ],
+        "z": [
+          0.0,
+          0.5
+        ]
+      },
+      "expected_bbox_mm": {
+        "x": [
+          -3.5,
+          3.5
+        ],
+        "y": [
+          -3.5,
+          3.5
+        ],
+        "z": [
+          0.0,
+          0.5
+        ]
+      },
+      "bbox_ok": true,
+      "volume_mm3": 15,
+      "analytic_volume_mm3": 15.2,
+      "mass_g": 0.12,
+      "faces": 4,
+      "features": [
+        "[1] 拉伸1",
+        "[2] 拉伸2"
+      ],
+      "thread": "plain shank",
+      "native_output": "parts/ISO7089_M3.ipt",
+      "file": "models/ISO7089_M3.step",
+      "sha256": "5014f9005a50f39c809af12384a17207e0185af0ad672ce6febc44e7d96ccd04"
+    },
+    {
+      "part_number": "ISO7089_M4",
+      "family": "ISO7089",
+      "standard": "ISO 7089",
+      "size": "M4",
+      "length": null,
+      "bbox_mm": {
+        "x": [
+          -4.5,
+          4.5
+        ],
+        "y": [
+          -4.5,
+          4.5
+        ],
+        "z": [
+          0.0,
+          0.8
+        ]
+      },
+      "expected_bbox_mm": {
+        "x": [
+          -4.5,
+          4.5
+        ],
+        "y": [
+          -4.5,
+          4.5
+        ],
+        "z": [
+          0.0,
+          0.8
+        ]
+      },
+      "bbox_ok": true,
+      "volume_mm3": 39,
+      "analytic_volume_mm3": 39.3,
+      "mass_g": 0.31,
+      "faces": 4,
+      "features": [
+        "[1] 拉伸1",
+        "[2] 拉伸2"
+      ],
+      "thread": "plain shank",
+      "native_output": "parts/ISO7089_M4.ipt",
+      "file": "models/ISO7089_M4.step",
+      "sha256": "e8081931c7e0d6074f3881c10e2e46dc555631be0fc242ecf551373317bdcca2"
+    },
+    {
+      "part_number": "ISO7089_M5",
+      "family": "ISO7089",
+      "standard": "ISO 7089",
+      "size": "M5",
+      "length": null,
+      "bbox_mm": {
+        "x": [
+          -5.0,
+          5.0
+        ],
+        "y": [
+          -5.0,
+          5.0
+        ],
+        "z": [
+          0.0,
+          1.0
+        ]
+      },
+      "expected_bbox_mm": {
+        "x": [
+          -5.0,
+          5.0
+        ],
+        "y": [
+          -5.0,
+          5.0
+        ],
+        "z": [
+          0.0,
+          1.0
+        ]
+      },
+      "bbox_ok": true,
+      "volume_mm3": 56,
+      "analytic_volume_mm3": 56.5,
+      "mass_g": 0.44,
+      "faces": 4,
+      "features": [
+        "[1] 拉伸1",
+        "[2] 拉伸2"
+      ],
+      "thread": "plain shank",
+      "native_output": "parts/ISO7089_M5.ipt",
+      "file": "models/ISO7089_M5.step",
+      "sha256": "c3456dce8981da30e502c1cc9c55d7f11f9ecd9ce3acb6b50ee7665377607f47"
+    },
+    {
+      "part_number": "ISO7089_M6",
+      "family": "ISO7089",
+      "standard": "ISO 7089",
+      "size": "M6",
+      "length": null,
+      "bbox_mm": {
+        "x": [
+          -6.0,
+          6.0
+        ],
+        "y": [
+          -6.0,
+          6.0
+        ],
+        "z": [
+          0.0,
+          1.6
+        ]
+      },
+      "expected_bbox_mm": {
+        "x": [
+          -6.0,
+          6.0
+        ],
+        "y": [
+          -6.0,
+          6.0
+        ],
+        "z": [
+          0.0,
+          1.6
+        ]
+      },
+      "bbox_ok": true,
+      "volume_mm3": 129,
+      "analytic_volume_mm3": 129.5,
+      "mass_g": 1.02,
+      "faces": 4,
+      "features": [
+        "[1] 拉伸1",
+        "[2] 拉伸2"
+      ],
+      "thread": "plain shank",
+      "native_output": "parts/ISO7089_M6.ipt",
+      "file": "models/ISO7089_M6.step",
+      "sha256": "68413a6be3655c2bd8c0ae71dd12b8a000dbefa4b95b319890a7fd97ce1aabb8"
+    },
+    {
+      "part_number": "STANDOFF_M3x6",
+      "family": "STANDOFF",
+      "standard": "PROJECT",
+      "size": "M3",
+      "length": 6.0,
+      "bbox_mm": {
+        "x": [
+          -2.75,
+          2.75
+        ],
+        "y": [
+          -3.18,
+          3.18
+        ],
+        "z": [
+          0.0,
+          6.0
+        ]
+      },
+      "expected_bbox_mm": {
+        "x": [
+          -2.75,
+          2.75
+        ],
+        "y": [
+          -3.1754264805429417,
+          3.1754264805429417
+        ],
+        "z": [
+          0.0,
+          6.0
+        ]
+      },
+      "bbox_ok": true,
+      "volume_mm3": 129,
+      "analytic_volume_mm3": 127.7,
+      "mass_g": 1.0,
+      "faces": 9,
+      "features": [
+        "[1] 拉伸1",
+        "[2] 孔1"
+      ],
+      "thread": "cosmetic (tapped hole)",
+      "native_output": "parts/STANDOFF_M3x6.ipt",
+      "file": "models/STANDOFF_M3x6.step",
+      "sha256": "4af383e37714719e0211bbacf6c0deff382502b62bab7aa3ca060dd3d7132dd2"
+    },
+    {
+      "part_number": "STANDOFF_M3x8",
+      "family": "STANDOFF",
+      "standard": "PROJECT",
+      "size": "M3",
+      "length": 8.0,
+      "bbox_mm": {
+        "x": [
+          -2.75,
+          2.75
+        ],
+        "y": [
+          -3.18,
+          3.18
+        ],
+        "z": [
+          0.0,
+          8.0
+        ]
+      },
+      "expected_bbox_mm": {
+        "x": [
+          -2.75,
+          2.75
+        ],
+        "y": [
+          -3.1754264805429417,
+          3.1754264805429417
+        ],
+        "z": [
+          0.0,
+          8.0
+        ]
+      },
+      "bbox_ok": true,
+      "volume_mm3": 172,
+      "analytic_volume_mm3": 170.3,
+      "mass_g": 1.34,
+      "faces": 9,
+      "features": [
+        "[1] 拉伸1",
+        "[2] 孔1"
+      ],
+      "thread": "cosmetic (tapped hole)",
+      "native_output": "parts/STANDOFF_M3x8.ipt",
+      "file": "models/STANDOFF_M3x8.step",
+      "sha256": "fa74073c580a87dad1b91669101a02403f38afecb3b6f63b6f0b83954a758526"
+    },
+    {
+      "part_number": "STANDOFF_M3x10",
+      "family": "STANDOFF",
+      "standard": "PROJECT",
+      "size": "M3",
+      "length": 10.0,
+      "bbox_mm": {
+        "x": [
+          -2.75,
+          2.75
+        ],
+        "y": [
+          -3.18,
+          3.18
+        ],
+        "z": [
+          0.0,
+          10.0
+        ]
+      },
+      "expected_bbox_mm": {
+        "x": [
+          -2.75,
+          2.75
+        ],
+        "y": [
+          -3.1754264805429417,
+          3.1754264805429417
+        ],
+        "z": [
+          0.0,
+          10.0
+        ]
+      },
+      "bbox_ok": true,
+      "volume_mm3": 214,
+      "analytic_volume_mm3": 212.9,
+      "mass_g": 1.67,
+      "faces": 9,
+      "features": [
+        "[1] 拉伸1",
+        "[2] 孔1"
+      ],
+      "thread": "cosmetic (tapped hole)",
+      "native_output": "parts/STANDOFF_M3x10.ipt",
+      "file": "models/STANDOFF_M3x10.step",
+      "sha256": "5201753ac2548919bb2a5c6ed2ca530bdac6a1eba3edd15be9587d423e296e1e"
+    },
+    {
+      "part_number": "STANDOFF_M3x12",
+      "family": "STANDOFF",
+      "standard": "PROJECT",
+      "size": "M3",
+      "length": 12.0,
+      "bbox_mm": {
+        "x": [
+          -2.75,
+          2.75
+        ],
+        "y": [
+          -3.18,
+          3.18
+        ],
+        "z": [
+          0.0,
+          12.0
+        ]
+      },
+      "expected_bbox_mm": {
+        "x": [
+          -2.75,
+          2.75
+        ],
+        "y": [
+          -3.1754264805429417,
+          3.1754264805429417
+        ],
+        "z": [
+          0.0,
+          12.0
+        ]
+      },
+      "bbox_ok": true,
+      "volume_mm3": 257,
+      "analytic_volume_mm3": 255.5,
+      "mass_g": 2.01,
+      "faces": 9,
+      "features": [
+        "[1] 拉伸1",
+        "[2] 孔1"
+      ],
+      "thread": "cosmetic (tapped hole)",
+      "native_output": "parts/STANDOFF_M3x12.ipt",
+      "file": "models/STANDOFF_M3x12.step",
+      "sha256": "bf026fde0c359b646d3a14160d255d34fe71cb064e5e2f9c536d0ba266547677"
+    },
+    {
+      "part_number": "STANDOFF_M4x6",
+      "family": "STANDOFF",
+      "standard": "PROJECT",
+      "size": "M4",
+      "length": 6.0,
+      "bbox_mm": {
+        "x": [
+          -3.5,
+          3.5
+        ],
+        "y": [
+          -4.04,
+          4.04
+        ],
+        "z": [
+          0.0,
+          6.0
+        ]
+      },
+      "expected_bbox_mm": {
+        "x": [
+          -3.5,
+          3.5
+        ],
+        "y": [
+          -4.041451884327381,
+          4.041451884327381
+        ],
+        "z": [
+          0.0,
+          6.0
+        ]
+      },
+      "bbox_ok": true,
+      "volume_mm3": 205,
+      "analytic_volume_mm3": 203.3,
+      "mass_g": 1.6,
+      "faces": 9,
+      "features": [
+        "[1] 拉伸1",
+        "[2] 孔1"
+      ],
+      "thread": "cosmetic (tapped hole)",
+      "native_output": "parts/STANDOFF_M4x6.ipt",
+      "file": "models/STANDOFF_M4x6.step",
+      "sha256": "f204af14b05bb83c597aeea5f6035cb5fd5bf4d889f87000fc86d1ea33b590bb"
+    },
+    {
+      "part_number": "STANDOFF_M4x8",
+      "family": "STANDOFF",
+      "standard": "PROJECT",
+      "size": "M4",
+      "length": 8.0,
+      "bbox_mm": {
+        "x": [
+          -3.5,
+          3.5
+        ],
+        "y": [
+          -4.04,
+          4.04
+        ],
+        "z": [
+          0.0,
+          8.0
+        ]
+      },
+      "expected_bbox_mm": {
+        "x": [
+          -3.5,
+          3.5
+        ],
+        "y": [
+          -4.041451884327381,
+          4.041451884327381
+        ],
+        "z": [
+          0.0,
+          8.0
+        ]
+      },
+      "bbox_ok": true,
+      "volume_mm3": 273,
+      "analytic_volume_mm3": 271.1,
+      "mass_g": 2.13,
+      "faces": 9,
+      "features": [
+        "[1] 拉伸1",
+        "[2] 孔1"
+      ],
+      "thread": "cosmetic (tapped hole)",
+      "native_output": "parts/STANDOFF_M4x8.ipt",
+      "file": "models/STANDOFF_M4x8.step",
+      "sha256": "368f4032b65771b9168642adce212401b858dc79d73fb3ab7cec8422284d86e1"
+    },
+    {
+      "part_number": "STANDOFF_M4x10",
+      "family": "STANDOFF",
+      "standard": "PROJECT",
+      "size": "M4",
+      "length": 10.0,
+      "bbox_mm": {
+        "x": [
+          -3.5,
+          3.5
+        ],
+        "y": [
+          -4.04,
+          4.04
+        ],
+        "z": [
+          0.0,
+          10.0
+        ]
+      },
+      "expected_bbox_mm": {
+        "x": [
+          -3.5,
+          3.5
+        ],
+        "y": [
+          -4.041451884327381,
+          4.041451884327381
+        ],
+        "z": [
+          0.0,
+          10.0
+        ]
+      },
+      "bbox_ok": true,
+      "volume_mm3": 342,
+      "analytic_volume_mm3": 338.8,
+      "mass_g": 2.66,
+      "faces": 9,
+      "features": [
+        "[1] 拉伸1",
+        "[2] 孔1"
+      ],
+      "thread": "cosmetic (tapped hole)",
+      "native_output": "parts/STANDOFF_M4x10.ipt",
+      "file": "models/STANDOFF_M4x10.step",
+      "sha256": "ea7b78171357bb79a4474a0a2e3a48e7dbad82ea4658791de4680ed1c05794b7"
+    },
+    {
+      "part_number": "STANDOFF_M4x12",
+      "family": "STANDOFF",
+      "standard": "PROJECT",
+      "size": "M4",
+      "length": 12.0,
+      "bbox_mm": {
+        "x": [
+          -3.5,
+          3.5
+        ],
+        "y": [
+          -4.04,
+          4.04
+        ],
+        "z": [
+          0.0,
+          12.0
+        ]
+      },
+      "expected_bbox_mm": {
+        "x": [
+          -3.5,
+          3.5
+        ],
+        "y": [
+          -4.041451884327381,
+          4.041451884327381
+        ],
+        "z": [
+          0.0,
+          12.0
+        ]
+      },
+      "bbox_ok": true,
+      "volume_mm3": 410,
+      "analytic_volume_mm3": 406.6,
+      "mass_g": 3.19,
+      "faces": 9,
+      "features": [
+        "[1] 拉伸1",
+        "[2] 孔1"
+      ],
+      "thread": "cosmetic (tapped hole)",
+      "native_output": "parts/STANDOFF_M4x12.ipt",
+      "file": "models/STANDOFF_M4x12.step",
+      "sha256": "65262c42dabc19082eb4bba03e981f0852bce46c23d1db14cd6f0c214bacd2c5"
+    }
+  ],
+  "failures": [],
+  "provenance": "Publication rebuild: 42 native models generated from the included code; published AP214 STEP files independently read and audited with Gmsh 4.15.2. Native outputs are intentionally not included."
+}

@@ -1,0 +1,1101 @@
+{
+  "status": "PASS",
+  "reader": "Gmsh 4.15.2 / OpenCASCADE",
+  "expected": 42,
+  "checked": 42,
+  "failed": [],
+  "checks": [
+    {
+      "part": "ISO4762_M3x8",
+      "file": "models/ISO4762_M3x8.step",
+      "status": "PASS",
+      "volume_mm3": 118.99062728810839,
+      "analytic_volume_mm3": 120.78709468718614,
+      "bbox_mm": {
+        "x": [
+          -2.75,
+          2.75
+        ],
+        "y": [
+          -2.75,
+          2.75
+        ],
+        "z": [
+          -8.0,
+          3.0
+        ]
+      },
+      "bbox_ok": true,
+      "volume_ok": true,
+      "faces": 14,
+      "faces_ok": true,
+      "single_body": true
+    },
+    {
+      "part": "ISO4762_M3x10",
+      "file": "models/ISO4762_M3x10.step",
+      "status": "PASS",
+      "volume_mm3": 133.12779422926246,
+      "analytic_volume_mm3": 134.9242616283402,
+      "bbox_mm": {
+        "x": [
+          -2.75,
+          2.75
+        ],
+        "y": [
+          -2.75,
+          2.75
+        ],
+        "z": [
+          -10.0,
+          3.0
+        ]
+      },
+      "bbox_ok": true,
+      "volume_ok": true,
+      "faces": 14,
+      "faces_ok": true,
+      "single_body": true
+    },
+    {
+      "part": "ISO4762_M3x12",
+      "file": "models/ISO4762_M3x12.step",
+      "status": "PASS",
+      "volume_mm3": 147.2649611704165,
+      "analytic_volume_mm3": 149.06142856949427,
+      "bbox_mm": {
+        "x": [
+          -2.75,
+          2.75
+        ],
+        "y": [
+          -2.75,
+          2.75
+        ],
+        "z": [
+          -12.0,
+          3.0
+        ]
+      },
+      "bbox_ok": true,
+      "volume_ok": true,
+      "faces": 14,
+      "faces_ok": true,
+      "single_body": true
+    },
+    {
+      "part": "ISO4762_M3x16",
+      "file": "models/ISO4762_M3x16.step",
+      "status": "PASS",
+      "volume_mm3": 175.53929505272464,
+      "analytic_volume_mm3": 177.33576245180242,
+      "bbox_mm": {
+        "x": [
+          -2.75,
+          2.75
+        ],
+        "y": [
+          -2.75,
+          2.75
+        ],
+        "z": [
+          -16.0,
+          3.0
+        ]
+      },
+      "bbox_ok": true,
+      "volume_ok": true,
+      "faces": 14,
+      "faces_ok": true,
+      "single_body": true
+    },
+    {
+      "part": "ISO4762_M4x8",
+      "file": "models/ISO4762_M4x8.step",
+      "status": "PASS",
+      "volume_mm3": 236.47932368775952,
+      "analytic_volume_mm3": 238.88054767265334,
+      "bbox_mm": {
+        "x": [
+          -3.5,
+          3.5
+        ],
+        "y": [
+          -3.5,
+          3.5
+        ],
+        "z": [
+          -8.0,
+          4.0
+        ]
+      },
+      "bbox_ok": true,
+      "volume_ok": true,
+      "faces": 14,
+      "faces_ok": true,
+      "single_body": true
+    },
+    {
+      "part": "ISO4762_M4x10",
+      "file": "models/ISO4762_M4x10.step",
+      "status": "PASS",
+      "volume_mm3": 261.6120649164779,
+      "analytic_volume_mm3": 264.01328890137165,
+      "bbox_mm": {
+        "x": [
+          -3.5,
+          3.5
+        ],
+        "y": [
+          -3.5,
+          3.5
+        ],
+        "z": [
+          -10.0,
+          4.0
+        ]
+      },
+      "bbox_ok": true,
+      "volume_ok": true,
+      "faces": 14,
+      "faces_ok": true,
+      "single_body": true
+    },
+    {
+      "part": "ISO4762_M4x12",
+      "file": "models/ISO4762_M4x12.step",
+      "status": "PASS",
+      "volume_mm3": 286.7448061451962,
+      "analytic_volume_mm3": 289.14603013009,
+      "bbox_mm": {
+        "x": [
+          -3.5,
+          3.5
+        ],
+        "y": [
+          -3.5,
+          3.5
+        ],
+        "z": [
+          -12.0,
+          4.0
+        ]
+      },
+      "bbox_ok": true,
+      "volume_ok": true,
+      "faces": 14,
+      "faces_ok": true,
+      "single_body": true
+    },
+    {
+      "part": "ISO4762_M4x16",
+      "file": "models/ISO4762_M4x16.step",
+      "status": "PASS",
+      "volume_mm3": 337.01028860263295,
+      "analytic_volume_mm3": 339.4115125875267,
+      "bbox_mm": {
+        "x": [
+          -3.5,
+          3.5
+        ],
+        "y": [
+          -3.5,
+          3.5
+        ],
+        "z": [
+          -16.0,
+          4.0
+        ]
+      },
+      "bbox_ok": true,
+      "volume_ok": true,
+      "faces": 14,
+      "faces_ok": true,
+      "single_body": true
+    },
+    {
+      "part": "ISO4762_M4x20",
+      "file": "models/ISO4762_M4x20.step",
+      "status": "PASS",
+      "volume_mm3": 387.2757710600696,
+      "analytic_volume_mm3": 389.6769950449634,
+      "bbox_mm": {
+        "x": [
+          -3.5,
+          3.5
+        ],
+        "y": [
+          -3.5,
+          3.5
+        ],
+        "z": [
+          -20.0,
+          4.0
+        ]
+      },
+      "bbox_ok": true,
+      "volume_ok": true,
+      "faces": 14,
+      "faces_ok": true,
+      "single_body": true
+    },
+    {
+      "part": "ISO4762_M4x25",
+      "file": "models/ISO4762_M4x25.step",
+      "status": "PASS",
+      "volume_mm3": 450.1076241318656,
+      "analytic_volume_mm3": 452.5088481167593,
+      "bbox_mm": {
+        "x": [
+          -3.5,
+          3.5
+        ],
+        "y": [
+          -3.5,
+          3.5
+        ],
+        "z": [
+          -25.0,
+          4.0
+        ]
+      },
+      "bbox_ok": true,
+      "volume_ok": true,
+      "faces": 14,
+      "faces_ok": true,
+      "single_body": true
+    },
+    {
+      "part": "ISO4762_M5x12",
+      "file": "models/ISO4762_M5x12.step",
+      "status": "PASS",
+      "volume_mm3": 481.6975388244754,
+      "analytic_volume_mm3": 484.7035193951852,
+      "bbox_mm": {
+        "x": [
+          -4.25,
+          4.25
+        ],
+        "y": [
+          -4.25,
+          4.25
+        ],
+        "z": [
+          -12.0,
+          5.0
+        ]
+      },
+      "bbox_ok": true,
+      "volume_ok": true,
+      "faces": 14,
+      "faces_ok": true,
+      "single_body": true
+    },
+    {
+      "part": "ISO4762_M5x16",
+      "file": "models/ISO4762_M5x16.step",
+      "status": "PASS",
+      "volume_mm3": 560.2373551642202,
+      "analytic_volume_mm3": 563.2433357349299,
+      "bbox_mm": {
+        "x": [
+          -4.25,
+          4.25
+        ],
+        "y": [
+          -4.25,
+          4.25
+        ],
+        "z": [
+          -16.0,
+          5.0
+        ]
+      },
+      "bbox_ok": true,
+      "volume_ok": true,
+      "faces": 14,
+      "faces_ok": true,
+      "single_body": true
+    },
+    {
+      "part": "ISO4762_M5x20",
+      "file": "models/ISO4762_M5x20.step",
+      "status": "PASS",
+      "volume_mm3": 638.777171503965,
+      "analytic_volume_mm3": 641.7831520746748,
+      "bbox_mm": {
+        "x": [
+          -4.25,
+          4.25
+        ],
+        "y": [
+          -4.25,
+          4.25
+        ],
+        "z": [
+          -20.0,
+          5.0
+        ]
+      },
+      "bbox_ok": true,
+      "volume_ok": true,
+      "faces": 14,
+      "faces_ok": true,
+      "single_body": true
+    },
+    {
+      "part": "ISO4762_M5x25",
+      "file": "models/ISO4762_M5x25.step",
+      "status": "PASS",
+      "volume_mm3": 736.9519419286461,
+      "analytic_volume_mm3": 739.9579224993558,
+      "bbox_mm": {
+        "x": [
+          -4.25,
+          4.25
+        ],
+        "y": [
+          -4.25,
+          4.25
+        ],
+        "z": [
+          -25.0,
+          5.0
+        ]
+      },
+      "bbox_ok": true,
+      "volume_ok": true,
+      "faces": 14,
+      "faces_ok": true,
+      "single_body": true
+    },
+    {
+      "part": "ISO4762_M6x16",
+      "file": "models/ISO4762_M6x16.step",
+      "status": "PASS",
+      "volume_mm3": 855.0655977150404,
+      "analytic_volume_mm3": 858.6763348715663,
+      "bbox_mm": {
+        "x": [
+          -5.0,
+          5.0
+        ],
+        "y": [
+          -5.0,
+          5.0
+        ],
+        "z": [
+          -16.0,
+          6.0
+        ]
+      },
+      "bbox_ok": true,
+      "volume_ok": true,
+      "faces": 14,
+      "faces_ok": true,
+      "single_body": true
+    },
+    {
+      "part": "ISO4762_M6x20",
+      "file": "models/ISO4762_M6x20.step",
+      "status": "PASS",
+      "volume_mm3": 968.1629332442731,
+      "analytic_volume_mm3": 971.7736704007987,
+      "bbox_mm": {
+        "x": [
+          -5.0,
+          5.0
+        ],
+        "y": [
+          -5.0,
+          5.0
+        ],
+        "z": [
+          -20.0,
+          6.0
+        ]
+      },
+      "bbox_ok": true,
+      "volume_ok": true,
+      "faces": 14,
+      "faces_ok": true,
+      "single_body": true
+    },
+    {
+      "part": "ISO4762_M6x25",
+      "file": "models/ISO4762_M6x25.step",
+      "status": "PASS",
+      "volume_mm3": 1109.5346026558138,
+      "analytic_volume_mm3": 1113.1453398123394,
+      "bbox_mm": {
+        "x": [
+          -5.0,
+          5.0
+        ],
+        "y": [
+          -5.0,
+          5.0
+        ],
+        "z": [
+          -25.0,
+          6.0
+        ]
+      },
+      "bbox_ok": true,
+      "volume_ok": true,
+      "faces": 14,
+      "faces_ok": true,
+      "single_body": true
+    },
+    {
+      "part": "ISO10642_M3x8",
+      "file": "models/ISO10642_M3x8.step",
+      "status": "PASS",
+      "volume_mm3": 66.52094570094977,
+      "analytic_volume_mm3": 67.56814325214637,
+      "bbox_mm": {
+        "x": [
+          -3.0,
+          3.0
+        ],
+        "y": [
+          -3.0,
+          3.0
+        ],
+        "z": [
+          -8.0,
+          1.38777878078145e-16
+        ]
+      },
+      "bbox_ok": true,
+      "volume_ok": true,
+      "faces": 12,
+      "faces_ok": true,
+      "single_body": true
+    },
+    {
+      "part": "ISO10642_M3x10",
+      "file": "models/ISO10642_M3x10.step",
+      "status": "PASS",
+      "volume_mm3": 80.65811264210384,
+      "analytic_volume_mm3": 81.70531019330043,
+      "bbox_mm": {
+        "x": [
+          -3.0,
+          3.0
+        ],
+        "y": [
+          -3.0,
+          3.0
+        ],
+        "z": [
+          -10.0,
+          1.38777878078145e-16
+        ]
+      },
+      "bbox_ok": true,
+      "volume_ok": true,
+      "faces": 12,
+      "faces_ok": true,
+      "single_body": true
+    },
+    {
+      "part": "ISO10642_M3x12",
+      "file": "models/ISO10642_M3x12.step",
+      "status": "PASS",
+      "volume_mm3": 94.79527958325792,
+      "analytic_volume_mm3": 95.84247713445451,
+      "bbox_mm": {
+        "x": [
+          -3.0,
+          3.0
+        ],
+        "y": [
+          -3.0,
+          3.0
+        ],
+        "z": [
+          -12.0,
+          1.38777878078145e-16
+        ]
+      },
+      "bbox_ok": true,
+      "volume_ok": true,
+      "faces": 12,
+      "faces_ok": true,
+      "single_body": true
+    },
+    {
+      "part": "ISO10642_M4x10",
+      "file": "models/ISO10642_M4x10.step",
+      "status": "PASS",
+      "volume_mm3": 151.23894062060424,
+      "analytic_volume_mm3": 152.67883725349955,
+      "bbox_mm": {
+        "x": [
+          -4.0,
+          4.0
+        ],
+        "y": [
+          -4.0,
+          4.0
+        ],
+        "z": [
+          -10.0,
+          1.38777878078145e-16
+        ]
+      },
+      "bbox_ok": true,
+      "volume_ok": true,
+      "faces": 12,
+      "faces_ok": true,
+      "single_body": true
+    },
+    {
+      "part": "ISO10642_M4x12",
+      "file": "models/ISO10642_M4x12.step",
+      "status": "PASS",
+      "volume_mm3": 176.3716818493226,
+      "analytic_volume_mm3": 177.8115784822179,
+      "bbox_mm": {
+        "x": [
+          -4.0,
+          4.0
+        ],
+        "y": [
+          -4.0,
+          4.0
+        ],
+        "z": [
+          -12.0,
+          0.0
+        ]
+      },
+      "bbox_ok": true,
+      "volume_ok": true,
+      "faces": 12,
+      "faces_ok": true,
+      "single_body": true
+    },
+    {
+      "part": "ISO10642_M4x16",
+      "file": "models/ISO10642_M4x16.step",
+      "status": "PASS",
+      "volume_mm3": 226.63716430675927,
+      "analytic_volume_mm3": 228.0770609396546,
+      "bbox_mm": {
+        "x": [
+          -4.0,
+          4.0
+        ],
+        "y": [
+          -4.0,
+          4.0
+        ],
+        "z": [
+          -16.0,
+          0.0
+        ]
+      },
+      "bbox_ok": true,
+      "volume_ok": true,
+      "faces": 12,
+      "faces_ok": true,
+      "single_body": true
+    },
+    {
+      "part": "ISO10642_M4x20",
+      "file": "models/ISO10642_M4x20.step",
+      "status": "PASS",
+      "volume_mm3": 276.902646764196,
+      "analytic_volume_mm3": 278.34254339709133,
+      "bbox_mm": {
+        "x": [
+          -4.0,
+          4.0
+        ],
+        "y": [
+          -4.0,
+          4.0
+        ],
+        "z": [
+          -20.0,
+          0.0
+        ]
+      },
+      "bbox_ok": true,
+      "volume_ok": true,
+      "faces": 12,
+      "faces_ok": true,
+      "single_body": true
+    },
+    {
+      "part": "ISO10642_M5x16",
+      "file": "models/ISO10642_M5x16.step",
+      "status": "PASS",
+      "volume_mm3": 366.0851736430827,
+      "analytic_volume_mm3": 367.91776935767683,
+      "bbox_mm": {
+        "x": [
+          -5.0,
+          5.0
+        ],
+        "y": [
+          -5.0,
+          5.0
+        ],
+        "z": [
+          -16.0,
+          2.77555756156289e-16
+        ]
+      },
+      "bbox_ok": true,
+      "volume_ok": true,
+      "faces": 12,
+      "faces_ok": true,
+      "single_body": true
+    },
+    {
+      "part": "ISO10642_M5x20",
+      "file": "models/ISO10642_M5x20.step",
+      "status": "PASS",
+      "volume_mm3": 444.6249899828275,
+      "analytic_volume_mm3": 446.4575856974216,
+      "bbox_mm": {
+        "x": [
+          -5.0,
+          5.0
+        ],
+        "y": [
+          -5.0,
+          5.0
+        ],
+        "z": [
+          -20.0,
+          2.77555756156289e-16
+        ]
+      },
+      "bbox_ok": true,
+      "volume_ok": true,
+      "faces": 12,
+      "faces_ok": true,
+      "single_body": true
+    },
+    {
+      "part": "ISO4032_M3",
+      "file": "models/ISO4032_M3.step",
+      "status": "PASS",
+      "volume_mm3": 43.096019245946444,
+      "analytic_volume_mm3": 51.09247186378852,
+      "bbox_mm": {
+        "x": [
+          -2.7500000000000004,
+          2.7500000000000004
+        ],
+        "y": [
+          -3.17542648054294,
+          3.17542648054294
+        ],
+        "z": [
+          0.0,
+          2.4
+        ]
+      },
+      "bbox_ok": true,
+      "volume_ok": true,
+      "faces": 11,
+      "faces_ok": true,
+      "single_body": true
+    },
+    {
+      "part": "ISO4032_M4",
+      "file": "models/ISO4032_M4.step",
+      "status": "PASS",
+      "volume_mm3": 97.47594107392274,
+      "analytic_volume_mm3": 108.42322811532571,
+      "bbox_mm": {
+        "x": [
+          -3.5000000000000004,
+          3.5000000000000004
+        ],
+        "y": [
+          -4.04145188432738,
+          4.04145188432738
+        ],
+        "z": [
+          0.0,
+          3.2
+        ]
+      },
+      "bbox_ok": true,
+      "volume_ok": true,
+      "faces": 11,
+      "faces_ok": true,
+      "single_body": true
+    },
+    {
+      "part": "ISO4032_M5",
+      "file": "models/ISO4032_M5.step",
+      "status": "PASS",
+      "volume_mm3": 153.46696687987605,
+      "analytic_volume_mm3": 166.28480895949232,
+      "bbox_mm": {
+        "x": [
+          -4.0,
+          4.0
+        ],
+        "y": [
+          -4.61880215351701,
+          4.61880215351701
+        ],
+        "z": [
+          0.0,
+          4.0
+        ]
+      },
+      "bbox_ok": true,
+      "volume_ok": true,
+      "faces": 11,
+      "faces_ok": true,
+      "single_body": true
+    },
+    {
+      "part": "ISO4032_M6",
+      "file": "models/ISO4032_M6.step",
+      "status": "PASS",
+      "volume_mm3": 317.4620002541772,
+      "analytic_volume_mm3": 334.8379314675383,
+      "bbox_mm": {
+        "x": [
+          -5.000000000000001,
+          5.000000000000001
+        ],
+        "y": [
+          -5.77350269189626,
+          5.77350269189626
+        ],
+        "z": [
+          -2.77555756156289e-16,
+          5.0
+        ]
+      },
+      "bbox_ok": true,
+      "volume_ok": true,
+      "faces": 11,
+      "faces_ok": true,
+      "single_body": true
+    },
+    {
+      "part": "ISO7089_M3",
+      "file": "models/ISO7089_M3.step",
+      "status": "PASS",
+      "volume_mm3": 15.22101640664255,
+      "analytic_volume_mm3": 15.221016406642548,
+      "bbox_mm": {
+        "x": [
+          -3.5,
+          3.5
+        ],
+        "y": [
+          -3.5,
+          3.5
+        ],
+        "z": [
+          0.0,
+          0.5
+        ]
+      },
+      "bbox_ok": true,
+      "volume_ok": true,
+      "faces": 4,
+      "faces_ok": true,
+      "single_body": true
+    },
+    {
+      "part": "ISO7089_M4",
+      "file": "models/ISO7089_M4.step",
+      "status": "PASS",
+      "volume_mm3": 39.27619135517961,
+      "analytic_volume_mm3": 39.2761913551796,
+      "bbox_mm": {
+        "x": [
+          -4.5,
+          4.5
+        ],
+        "y": [
+          -4.5,
+          4.5
+        ],
+        "z": [
+          0.0,
+          0.8
+        ]
+      },
+      "bbox_ok": true,
+      "volume_ok": true,
+      "faces": 4,
+      "faces_ok": true,
+      "single_body": true
+    },
+    {
+      "part": "ISO7089_M5",
+      "file": "models/ISO7089_M5.step",
+      "status": "PASS",
+      "volume_mm3": 56.47798192991051,
+      "analytic_volume_mm3": 56.477981929910506,
+      "bbox_mm": {
+        "x": [
+          -5.0,
+          5.0
+        ],
+        "y": [
+          -5.0,
+          5.0
+        ],
+        "z": [
+          0.0,
+          1.0
+        ]
+      },
+      "bbox_ok": true,
+      "volume_ok": true,
+      "faces": 4,
+      "faces_ok": true,
+      "single_body": true
+    },
+    {
+      "part": "ISO7089_M6",
+      "file": "models/ISO7089_M6.step",
+      "status": "PASS",
+      "volume_mm3": 129.4838828103569,
+      "analytic_volume_mm3": 129.4838828103569,
+      "bbox_mm": {
+        "x": [
+          -6.0,
+          6.0
+        ],
+        "y": [
+          -6.0,
+          6.0
+        ],
+        "z": [
+          0.0,
+          1.6
+        ]
+      },
+      "bbox_ok": true,
+      "volume_ok": true,
+      "faces": 4,
+      "faces_ok": true,
+      "single_body": true
+    },
+    {
+      "part": "STANDOFF_M3x6",
+      "file": "models/STANDOFF_M3x6.step",
+      "status": "PASS",
+      "volume_mm3": 128.68929787457407,
+      "analytic_volume_mm3": 127.73117965947131,
+      "bbox_mm": {
+        "x": [
+          -2.75,
+          2.75
+        ],
+        "y": [
+          -3.17542648054294,
+          3.17542648054294
+        ],
+        "z": [
+          0.0,
+          6.0
+        ]
+      },
+      "bbox_ok": true,
+      "volume_ok": true,
+      "faces": 9,
+      "faces_ok": true,
+      "single_body": true
+    },
+    {
+      "part": "STANDOFF_M3x8",
+      "file": "models/STANDOFF_M3x8.step",
+      "status": "PASS",
+      "volume_mm3": 171.58573049943203,
+      "analytic_volume_mm3": 170.30823954596173,
+      "bbox_mm": {
+        "x": [
+          -2.75,
+          2.75
+        ],
+        "y": [
+          -3.17542648054294,
+          3.17542648054294
+        ],
+        "z": [
+          0.0,
+          8.0
+        ]
+      },
+      "bbox_ok": true,
+      "volume_ok": true,
+      "faces": 9,
+      "faces_ok": true,
+      "single_body": true
+    },
+    {
+      "part": "STANDOFF_M3x10",
+      "file": "models/STANDOFF_M3x10.step",
+      "status": "PASS",
+      "volume_mm3": 214.48216312429008,
+      "analytic_volume_mm3": 212.8852994324522,
+      "bbox_mm": {
+        "x": [
+          -2.75,
+          2.75
+        ],
+        "y": [
+          -3.17542648054294,
+          3.17542648054294
+        ],
+        "z": [
+          0.0,
+          10.0
+        ]
+      },
+      "bbox_ok": true,
+      "volume_ok": true,
+      "faces": 9,
+      "faces_ok": true,
+      "single_body": true
+    },
+    {
+      "part": "STANDOFF_M3x12",
+      "file": "models/STANDOFF_M3x12.step",
+      "status": "PASS",
+      "volume_mm3": 257.37859574914813,
+      "analytic_volume_mm3": 255.46235931894262,
+      "bbox_mm": {
+        "x": [
+          -2.75,
+          2.75
+        ],
+        "y": [
+          -3.17542648054294,
+          3.17542648054294
+        ],
+        "z": [
+          0.0,
+          12.0
+        ]
+      },
+      "bbox_ok": true,
+      "volume_ok": true,
+      "faces": 9,
+      "faces_ok": true,
+      "single_body": true
+    },
+    {
+      "part": "STANDOFF_M4x6",
+      "file": "models/STANDOFF_M4x6.step",
+      "status": "PASS",
+      "volume_mm3": 205.08160274139686,
+      "analytic_volume_mm3": 203.2935527162357,
+      "bbox_mm": {
+        "x": [
+          -3.5,
+          3.5
+        ],
+        "y": [
+          -4.04145188432738,
+          4.04145188432738
+        ],
+        "z": [
+          0.0,
+          6.0
+        ]
+      },
+      "bbox_ok": true,
+      "volume_ok": true,
+      "faces": 9,
+      "faces_ok": true,
+      "single_body": true
+    },
+    {
+      "part": "STANDOFF_M4x8",
+      "file": "models/STANDOFF_M4x8.step",
+      "status": "PASS",
+      "volume_mm3": 273.44213698852917,
+      "analytic_volume_mm3": 271.05807028831424,
+      "bbox_mm": {
+        "x": [
+          -3.5,
+          3.5
+        ],
+        "y": [
+          -4.04145188432738,
+          4.04145188432738
+        ],
+        "z": [
+          0.0,
+          8.0
+        ]
+      },
+      "bbox_ok": true,
+      "volume_ok": true,
+      "faces": 9,
+      "faces_ok": true,
+      "single_body": true
+    },
+    {
+      "part": "STANDOFF_M4x10",
+      "file": "models/STANDOFF_M4x10.step",
+      "status": "PASS",
+      "volume_mm3": 341.8026712356615,
+      "analytic_volume_mm3": 338.8225878603928,
+      "bbox_mm": {
+        "x": [
+          -3.5,
+          3.5
+        ],
+        "y": [
+          -4.04145188432738,
+          4.04145188432738
+        ],
+        "z": [
+          0.0,
+          10.0
+        ]
+      },
+      "bbox_ok": true,
+      "volume_ok": true,
+      "faces": 9,
+      "faces_ok": true,
+      "single_body": true
+    },
+    {
+      "part": "STANDOFF_M4x12",
+      "file": "models/STANDOFF_M4x12.step",
+      "status": "PASS",
+      "volume_mm3": 410.1632054827937,
+      "analytic_volume_mm3": 406.5871054324714,
+      "bbox_mm": {
+        "x": [
+          -3.5,
+          3.5
+        ],
+        "y": [
+          -4.04145188432738,
+          4.04145188432738
+        ],
+        "z": [
+          0.0,
+          12.0
+        ]
+      },
+      "bbox_ok": true,
+      "volume_ok": true,
+      "faces": 9,
+      "faces_ok": true,
+      "single_body": true
+    }
+  ]
+}
